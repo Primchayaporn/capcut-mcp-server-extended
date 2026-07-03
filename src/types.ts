@@ -96,7 +96,8 @@ export interface StickerConfig {
 
 export interface ApiResponse<T> {
   success: boolean;
-  result?: T;
+  // VectCutAPI nests the payload under `output`, not `result`.
+  output?: T;
   error?: string;
 }
 

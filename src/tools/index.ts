@@ -133,11 +133,11 @@ Examples:
           fps: params.fps
         });
 
-        if (!response.success || !response.result) {
+        if (!response.success || !response.output) {
           throw new Error(response.error || 'Failed to create draft');
         }
 
-        return formatResponse(response.result, params.response_format);
+        return formatResponse(response.output, params.response_format);
       } catch (error) {
         return handleError(error);
       }
@@ -179,11 +179,11 @@ Examples:
       try {
         const response = await apiClient.addVideo(params);
 
-        if (!response.success || !response.result) {
+        if (!response.success || !response.output) {
           throw new Error(response.error || 'Failed to add video');
         }
 
-        return formatResponse(response.result, params.response_format);
+        return formatResponse(response.output, params.response_format);
       } catch (error) {
         return handleError(error);
       }
@@ -224,11 +224,11 @@ Examples:
       try {
         const response = await apiClient.addAudio(params);
 
-        if (!response.success || !response.result) {
+        if (!response.success || !response.output) {
           throw new Error(response.error || 'Failed to add audio');
         }
 
-        return formatResponse(response.result, params.response_format);
+        return formatResponse(response.output, params.response_format);
       } catch (error) {
         return handleError(error);
       }
@@ -276,11 +276,11 @@ Examples:
       try {
         const response = await apiClient.addText(params);
 
-        if (!response.success || !response.result) {
+        if (!response.success || !response.output) {
           throw new Error(response.error || 'Failed to add text');
         }
 
-        return formatResponse(response.result, params.response_format);
+        return formatResponse(response.output, params.response_format);
       } catch (error) {
         return handleError(error);
       }
@@ -323,11 +323,11 @@ Examples:
       try {
         const response = await apiClient.addImage(params);
 
-        if (!response.success || !response.result) {
+        if (!response.success || !response.output) {
           throw new Error(response.error || 'Failed to add image');
         }
 
-        return formatResponse(response.result, params.response_format);
+        return formatResponse(response.output, params.response_format);
       } catch (error) {
         return handleError(error);
       }
@@ -373,11 +373,11 @@ Example SRT format:
       try {
         const response = await apiClient.addSubtitle(params);
 
-        if (!response.success || !response.result) {
+        if (!response.success || !response.output) {
           throw new Error(response.error || 'Failed to add subtitle');
         }
 
-        return formatResponse(response.result, params.response_format);
+        return formatResponse(response.output, params.response_format);
       } catch (error) {
         return handleError(error);
       }
@@ -417,11 +417,11 @@ Examples:
       try {
         const response = await apiClient.addKeyframe(params);
 
-        if (!response.success || !response.result) {
+        if (!response.success || !response.output) {
           throw new Error(response.error || 'Failed to add keyframe');
         }
 
-        return formatResponse(response.result, params.response_format);
+        return formatResponse(response.output, params.response_format);
       } catch (error) {
         return handleError(error);
       }
@@ -461,11 +461,11 @@ Examples:
       try {
         const response = await apiClient.addEffect(params);
 
-        if (!response.success || !response.result) {
+        if (!response.success || !response.output) {
           throw new Error(response.error || 'Failed to add effect');
         }
 
-        return formatResponse(response.result, params.response_format);
+        return formatResponse(response.output, params.response_format);
       } catch (error) {
         return handleError(error);
       }
@@ -507,11 +507,11 @@ Examples:
       try {
         const response = await apiClient.addSticker(params);
 
-        if (!response.success || !response.result) {
+        if (!response.success || !response.output) {
           throw new Error(response.error || 'Failed to add sticker');
         }
 
-        return formatResponse(response.result, params.response_format);
+        return formatResponse(response.output, params.response_format);
       } catch (error) {
         return handleError(error);
       }
@@ -552,11 +552,11 @@ The draft folder starts with "dfd_" and should be copied to:
       try {
         const response = await apiClient.saveDraft(params.draft_id);
 
-        if (!response.success || !response.result) {
+        if (!response.success || !response.output) {
           throw new Error(response.error || 'Failed to save draft');
         }
 
-        return formatResponse(response.result, params.response_format);
+        return formatResponse(response.output, params.response_format);
       } catch (error) {
         return handleError(error);
       }
@@ -624,7 +624,7 @@ Examples:
           response_format: params.response_format,
         });
 
-        if (!textResponse.success || !textResponse.result) {
+        if (!textResponse.success || !textResponse.output) {
           throw new Error(textResponse.error || 'Failed to add text');
         }
 
@@ -674,7 +674,7 @@ Examples:
           }
         }
 
-        return formatResponse(textResponse.result, params.response_format);
+        return formatResponse(textResponse.output, params.response_format);
       } catch (error) {
         return handleError(error);
       }
@@ -717,11 +717,11 @@ Examples:
       try {
         const response = await apiClient.getDuration(params.url);
 
-        if (!response.success || !response.result) {
+        if (!response.success || !response.output) {
           throw new Error(response.error || 'Failed to get duration');
         }
 
-        return formatResponse(response.result, params.response_format);
+        return formatResponse(response.output, params.response_format);
       } catch (error) {
         return handleError(error);
       }
